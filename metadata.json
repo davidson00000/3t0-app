@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Matrix Match",
+  "description": "A cyberpunk-themed match-3 puzzle game inspired by 'The Matrix'. Players must clear locked tiles by making adjacent matches within a limited number of moves across three challenging levels. Features cascading combos, a persistent high score, and a 'digital rain' visual theme.",
+  "requestFramePermissions": []
+}
