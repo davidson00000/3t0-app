@@ -1,20 +1,33 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 3T0 – Casual Tile-Matching Puzzle
 
-# Run and deploy your AI Studio app
+**3T0** is a clean and minimalist puzzle game where your goal is to clear the board by matching three identical tiles.  
+The game is built with **Ionic React** and **Capacitor**, and works both on iOS and Web.
 
-This contains everything you need to run your app locally.
+---
 
-View your app in AI Studio: https://ai.studio/apps/drive/1Y2VXCek6tHpvetj34NRFo8L-up_rGZnx
+## 🎮 Features
+- Easy to learn, hard to master tile-matching gameplay
+- Minimalist and stylish interface
+- Works completely offline
+- No ads, no tracking
+- Lightweight and fast
 
-## Run Locally
+---
 
-**Prerequisites:**  Node.js
+## 🚀 Run Locally
 
+**Prerequisites:**  
+- Node.js (latest LTS recommended)  
+- npm
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+**Steps:**
+```bash
+# 1. Install dependencies
+npm install
+
+# 2. Run in development mode
+npm run dev
+
+# 3. Build for production
+npm run build
+
